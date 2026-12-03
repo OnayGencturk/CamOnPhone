@@ -42,6 +42,19 @@ The installer registers the virtual camera. CamOnPhone enables it after the firs
 
 CamOnPhone Microphone carries your voice to the call. CamOnPhone Speaker sends the call audio to your phone. The installer includes the signed USB/IP component Windows uses to connect these devices. The first Windows installation adds the camera and audio components for all users.
 
+### What's in the Windows installer
+
+The x64 installer for 0.0.1 Public Alpha includes the .NET runtime and the camera and audio components for offline installation. Sizes below are approximate and refer to the download.
+
+| Component | Download size |
+| --- | ---: |
+| .NET 10 runtime, WinForms, Windows API libraries and launcher | 55.46 MB |
+| Signed USB/IP installer for two-way audio | 26.08 MB |
+| CamOnPhone audio helper | 0.44 MB |
+| Virtual camera DLL | 0.16 MB |
+| CamOnPhone app, images and other files | 1.58 MB |
+| **Total** | 83.73 MB |
+
 [CamOnPhone · Open the set-up guide](https://camonphone.com/#kurulum)
 
 ---
@@ -76,6 +89,19 @@ Android telefonunu Windows kamerası olarak kullan. Sesini telefonun mikrofonuyl
 Kurucu sanal kamerayı Windows’a kaydeder. Telefondan ilk görüntü gelince CamOnPhone kamerayı otomatik açar.
 
 CamOnPhone Microphone sesini görüşmeye gönderir. CamOnPhone Speaker gelen sesi telefona iletir. Kurucu, Windows’un bu aygıtları bağlamak için kullandığı imzalı USB/IP bileşenini içerir. Windows’ta ilk kurulum kamera ve ses bileşenlerini tüm kullanıcılar için ekler.
+
+### Windows kurucusunun içeriği
+
+0.0.1 Public Alpha x64 kurucusu, çevrimdışı kurulum için .NET çalışma zamanını ve kamera ile ses bileşenlerini içerir. Aşağıdaki değerler indirilen dosyanın yaklaşık boyutlarıdır.
+
+| Bileşen | İndirme boyutu |
+| --- | ---: |
+| .NET 10 çalışma zamanı, WinForms, Windows API kitaplıkları ve başlatıcı | 55,46 MB |
+| İki yönlü ses için imzalı USB/IP kurucusu | 26,08 MB |
+| CamOnPhone ses yardımcı programı | 0,44 MB |
+| Sanal kamera DLL’i | 0,16 MB |
+| CamOnPhone uygulaması, görseller ve diğer dosyalar | 1,58 MB |
+| **Toplam** | 83,73 MB |
 
 [CamOnPhone · Kurulum rehberini aç](https://camonphone.com/tr/#kurulum)
 
@@ -112,6 +138,19 @@ De installer registreert de virtuele camera. CamOnPhone schakelt die in zodra he
 
 CamOnPhone Microphone verstuurt je stem. CamOnPhone Speaker stuurt het gespreksgeluid naar je telefoon. De installer bevat het ondertekende USB/IP-onderdeel waarmee Windows deze apparaten koppelt. De eerste installatie voegt de camera- en audio-onderdelen toe voor alle Windows-gebruikers.
 
+### Wat zit er in het Windows-installatieprogramma?
+
+Het x64-installatieprogramma voor 0.0.1 Public Alpha bevat de .NET-runtime en de camera- en geluidscomponenten voor offline installatie. De tabel toont de geschatte downloadgrootte per onderdeel.
+
+| Onderdeel | Downloadgrootte |
+| --- | ---: |
+| .NET 10-runtime, WinForms, Windows-API-bibliotheken en opstartprogramma | 55,46 MB |
+| Ondertekend USB/IP-installatieprogramma voor geluid in twee richtingen | 26,08 MB |
+| CamOnPhone-hulpprogramma voor geluid | 0,44 MB |
+| DLL voor de virtuele camera | 0,16 MB |
+| CamOnPhone-app, afbeeldingen en overige bestanden | 1,58 MB |
+| **Totaal** | 83,73 MB |
+
 [CamOnPhone · Open de installatiegids](https://camonphone.com/nl-be/#kurulum)
 
 ---
@@ -146,6 +185,19 @@ Nutze dein Android-Smartphone als Webcam für Windows. Sprich über das Telefonm
 Das Installationsprogramm registriert die virtuelle Kamera. CamOnPhone aktiviert sie, sobald das erste Bild vom Telefon eintrifft.
 
 CamOnPhone Microphone überträgt deine Stimme ins Meeting. CamOnPhone Speaker leitet den Ton ans Telefon. Das Installationsprogramm enthält die signierte USB/IP-Komponente, mit der Windows diese Geräte verbindet. Bei der ersten Windows-Installation werden Kamera und Audio für alle Benutzer eingerichtet.
+
+### Inhalt des Windows-Installationspakets
+
+Das x64-Installationspaket für 0.0.1 Public Alpha enthält die .NET-Laufzeitumgebung sowie die Kamera- und Audiokomponenten für eine Offlineinstallation. Die Tabelle zeigt die ungefähren Größen im Download.
+
+| Komponente | Downloadgröße |
+| --- | ---: |
+| .NET-10-Laufzeitumgebung, WinForms, Windows-API-Bibliotheken und Startprogramm | 55,46 MB |
+| Signiertes USB/IP-Installationsprogramm für Audio in beide Richtungen | 26,08 MB |
+| CamOnPhone-Audiohilfsprogramm | 0,44 MB |
+| DLL für die virtuelle Kamera | 0,16 MB |
+| CamOnPhone-Anwendung, Bilder und weitere Dateien | 1,58 MB |
+| **Gesamt** | 83,73 MB |
 
 [CamOnPhone · Einrichtungsanleitung öffnen](https://camonphone.com/de/#kurulum)
 
@@ -182,6 +234,19 @@ El instalador registra la cámara virtual. CamOnPhone la activa al recibir la pr
 
 CamOnPhone Microphone envía tu voz a la reunión. CamOnPhone Speaker envía el audio al teléfono. El instalador incluye el componente USB/IP firmado que Windows usa para conectar estos dispositivos. La primera instalación añade los componentes de cámara y audio para todos los usuarios de Windows.
 
+### Contenido del instalador de Windows
+
+El instalador x64 de 0.0.1 Public Alpha incluye el entorno de ejecución de .NET y los componentes de cámara y audio para la instalación sin conexión. La tabla indica los tamaños aproximados dentro de la descarga.
+
+| Componente | Tamaño de descarga |
+| --- | ---: |
+| Entorno de ejecución de .NET 10, WinForms, bibliotecas de la API de Windows y lanzador | 55,46 MB |
+| Instalador USB/IP firmado para audio bidireccional | 26,08 MB |
+| Componente auxiliar de audio de CamOnPhone | 0,44 MB |
+| DLL de la cámara virtual | 0,16 MB |
+| Aplicación CamOnPhone, imágenes y otros archivos | 1,58 MB |
+| **Total** | 83,73 MB |
+
 [CamOnPhone · Abrir la guía de configuración](https://camonphone.com/es/#kurulum)
 
 ---
@@ -217,6 +282,19 @@ O instalador regista a câmara virtual. O CamOnPhone ativa-a assim que recebe a 
 
 CamOnPhone Microphone envia a tua voz para a reunião. CamOnPhone Speaker envia o áudio para o telemóvel. O instalador inclui o componente USB/IP assinado que o Windows usa para ligar estes dispositivos. A primeira instalação adiciona os componentes de câmara e áudio para todos os utilizadores do Windows.
 
+### Conteúdo do instalador do Windows
+
+O instalador x64 da versão 0.0.1 Public Alpha inclui o ambiente de execução do .NET e os componentes de câmara e áudio para instalação offline. A tabela apresenta os tamanhos aproximados no ficheiro descarregado.
+
+| Componente | Tamanho da transferência |
+| --- | ---: |
+| Ambiente de execução do .NET 10, WinForms, bibliotecas da API do Windows e iniciador | 55,46 MB |
+| Instalador USB/IP assinado para áudio bidirecional | 26,08 MB |
+| Componente auxiliar de áudio do CamOnPhone | 0,44 MB |
+| DLL da câmara virtual | 0,16 MB |
+| Aplicação CamOnPhone, imagens e outros ficheiros | 1,58 MB |
+| **Total** | 83,73 MB |
+
 [CamOnPhone · Abrir o guia de configuração](https://camonphone.com/pt/#kurulum)
 
 ---
@@ -251,5 +329,18 @@ Utilise ton téléphone Android comme webcam pour Windows. Parle avec le micro d
 Le programme d’installation enregistre la caméra virtuelle. CamOnPhone l’active dès réception de la première image du téléphone.
 
 CamOnPhone Microphone transmet votre voix à la réunion. CamOnPhone Speaker envoie le son vers votre téléphone. Le programme d’installation inclut le composant USB/IP signé que Windows utilise pour connecter ces périphériques. La première installation ajoute les composants caméra et audio pour tous les utilisateurs de Windows.
+
+### Contenu du programme d’installation Windows
+
+Le programme d’installation x64 de la version 0.0.1 Public Alpha contient l’environnement d’exécution .NET et les composants de caméra et d’audio pour l’installation hors ligne. Le tableau indique leurs tailles approximatives dans le fichier téléchargé.
+
+| Composant | Taille au téléchargement |
+| --- | ---: |
+| Environnement d’exécution .NET 10, WinForms, bibliothèques d’API Windows et lanceur | 55,46 MB |
+| Programme d’installation USB/IP signé pour l’audio bidirectionnel | 26,08 MB |
+| Utilitaire audio CamOnPhone | 0,44 MB |
+| DLL de la caméra virtuelle | 0,16 MB |
+| Application CamOnPhone, images et autres fichiers | 1,58 MB |
+| **Total** | 83,73 MB |
 
 [CamOnPhone · Ouvrir le guide d’installation](https://camonphone.com/fr/#kurulum)
