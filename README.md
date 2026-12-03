@@ -1,10 +1,16 @@
 # CamOnPhone
 
-Use your Android phone as a webcam, microphone, and speaker for your Windows PC.
+![CamOnPhone — Use your phone as a webcam](./CamOnPhone-GitHub-Banner.png)
 
-CamOnPhone connects a nearby Android phone to a Windows 11 PC over Wi-Fi Direct. Scan the QR code displayed on the PC to pair. The two devices can stay on separate Wi-Fi networks.
+Use your Android phone as a webcam, microphone, and speaker for your Windows PC. CamOnPhone pairs a nearby phone and Windows 11 PC directly over Wi-Fi Direct, even when they are on separate Wi-Fi networks.
 
-Use the phone’s front or rear camera and microphone in compatible Windows meeting apps such as Microsoft Teams. Send meeting audio to the phone’s speaker.
+## Two apps, one connection
+
+1. Open CamOnPhone for Windows and display the pairing QR code.
+2. Open CamOnPhone on Android and scan the code.
+3. Select CamOnPhone in your compatible Windows meeting app to use the phone’s camera and audio.
+
+Switch between the front and rear cameras on Android. Use the phone microphone for the meeting and send meeting audio back to the phone speaker.
 
 *In development.*
 
