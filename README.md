@@ -4,6 +4,11 @@
 
 [English](#en) · [Türkçe](#tr) · [Nederlands (België)](#nl-be) · [Deutsch](#de) · [Español](#es) · [Português](#pt) · [Français](#fr)
 
+<p>
+  <img src="CamOnPhone-Windows-Home.png" alt="CamOnPhone · Windows" width="600">
+  <img src="CamOnPhone-Android-Home.png" alt="CamOnPhone · Android" width="190">
+</p>
+
 <a id="en"></a>
 ## English
 
