@@ -34,7 +34,7 @@ The installer registers the virtual camera. CamOnPhone enables it after the firs
 
 CamOnPhone Microphone carries your voice to the call. CamOnPhone Speaker sends the call audio to your phone. The installer includes the signed USB/IP component Windows uses to connect these devices. The first Windows installation adds the camera and audio components for all users.
 
-[CamOnPhone · Open the set-up guide](https://camonphone.com/#kurulum) · [CamOnPhone on GitHub](https://github.com/OnayGencturk/CamOnPhone)
+[CamOnPhone · Open the set-up guide](https://camonphone.com/#kurulum)
 
 ---
 
@@ -61,7 +61,7 @@ Kurucu sanal kamerayı Windows’a kaydeder. Telefondan ilk görüntü gelince C
 
 CamOnPhone Microphone sesini görüşmeye gönderir. CamOnPhone Speaker gelen sesi telefona iletir. Kurucu, Windows’un bu aygıtları bağlamak için kullandığı imzalı USB/IP bileşenini içerir. Windows’ta ilk kurulum kamera ve ses bileşenlerini tüm kullanıcılar için ekler.
 
-[CamOnPhone · Kurulum rehberini aç](https://camonphone.com/tr/#kurulum) · [GitHub’da CamOnPhone](https://github.com/OnayGencturk/CamOnPhone)
+[CamOnPhone · Kurulum rehberini aç](https://camonphone.com/tr/#kurulum)
 
 ---
 
@@ -88,7 +88,7 @@ De installer registreert de virtuele camera. CamOnPhone schakelt die in zodra he
 
 CamOnPhone Microphone verstuurt je stem. CamOnPhone Speaker stuurt het gespreksgeluid naar je telefoon. De installer bevat het ondertekende USB/IP-onderdeel waarmee Windows deze apparaten koppelt. De eerste installatie voegt de camera- en audio-onderdelen toe voor alle Windows-gebruikers.
 
-[CamOnPhone · Open de installatiegids](https://camonphone.com/nl-be/#kurulum) · [CamOnPhone op GitHub](https://github.com/OnayGencturk/CamOnPhone)
+[CamOnPhone · Open de installatiegids](https://camonphone.com/nl-be/#kurulum)
 
 ---
 
@@ -115,7 +115,7 @@ Das Installationsprogramm registriert die virtuelle Kamera. CamOnPhone aktiviert
 
 CamOnPhone Microphone überträgt deine Stimme ins Meeting. CamOnPhone Speaker leitet den Ton ans Telefon. Das Installationsprogramm enthält die signierte USB/IP-Komponente, mit der Windows diese Geräte verbindet. Bei der ersten Windows-Installation werden Kamera und Audio für alle Benutzer eingerichtet.
 
-[CamOnPhone · Einrichtungsanleitung öffnen](https://camonphone.com/de/#kurulum) · [CamOnPhone auf GitHub](https://github.com/OnayGencturk/CamOnPhone)
+[CamOnPhone · Einrichtungsanleitung öffnen](https://camonphone.com/de/#kurulum)
 
 ---
 
@@ -142,7 +142,7 @@ El instalador registra la cámara virtual. CamOnPhone la activa al recibir la pr
 
 CamOnPhone Microphone envía tu voz a la reunión. CamOnPhone Speaker envía el audio al teléfono. El instalador incluye el componente USB/IP firmado que Windows usa para conectar estos dispositivos. La primera instalación añade los componentes de cámara y audio para todos los usuarios de Windows.
 
-[CamOnPhone · Abrir la guía de configuración](https://camonphone.com/es/#kurulum) · [CamOnPhone en GitHub](https://github.com/OnayGencturk/CamOnPhone)
+[CamOnPhone · Abrir la guía de configuración](https://camonphone.com/es/#kurulum)
 
 ---
 
@@ -169,7 +169,7 @@ O instalador regista a câmara virtual. O CamOnPhone ativa-a assim que recebe a 
 
 CamOnPhone Microphone envia a tua voz para a reunião. CamOnPhone Speaker envia o áudio para o telemóvel. O instalador inclui o componente USB/IP assinado que o Windows usa para ligar estes dispositivos. A primeira instalação adiciona os componentes de câmara e áudio para todos os utilizadores do Windows.
 
-[CamOnPhone · Abrir o guia de configuração](https://camonphone.com/pt/#kurulum) · [CamOnPhone no GitHub](https://github.com/OnayGencturk/CamOnPhone)
+[CamOnPhone · Abrir o guia de configuração](https://camonphone.com/pt/#kurulum)
 
 ---
 
@@ -196,4 +196,4 @@ Le programme d’installation enregistre la caméra virtuelle. CamOnPhone l’ac
 
 CamOnPhone Microphone transmet votre voix à la réunion. CamOnPhone Speaker envoie le son vers votre téléphone. Le programme d’installation inclut le composant USB/IP signé que Windows utilise pour connecter ces périphériques. La première installation ajoute les composants caméra et audio pour tous les utilisateurs de Windows.
 
-[CamOnPhone · Ouvrir le guide d’installation](https://camonphone.com/fr/#kurulum) · [CamOnPhone sur GitHub](https://github.com/OnayGencturk/CamOnPhone)
+[CamOnPhone · Ouvrir le guide d’installation](https://camonphone.com/fr/#kurulum)
