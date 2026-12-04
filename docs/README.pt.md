@@ -6,13 +6,15 @@
 
 <a id="pt"></a>
 
-Transforma o teu telemóvel Android numa webcam sem fios para Windows 11. Usa-o como câmara e microfone no Microsoft Teams, no Jitsi Meet ou no Google Meet e ouve a reunião pelo altifalante do telemóvel.
+Usa o teu telemóvel Android como webcam, microfone ou altifalante do PC. Escolhe os dispositivos CamOnPhone de que precisas no Windows ou usa os três no Teams, Jitsi Meet e Google Meet.
 
-[**Descarregar para Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Descarregar o APK para Android**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
+Escolhe a câmara frontal ou traseira. Pausa o vídeo no telemóvel para mostrar uma imagem fixa enquanto a conversa continua.
+
+[**Descarregar para Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Windows-0.0.2-alpha-x64.exe) · [**Descarregar o APK para Android**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Android-0.0.2-alpha.apk)
 
 <p>
   <a href="../assets/windows-pt.webp"><img src="../assets/windows-pt.webp" alt="CamOnPhone para Windows com CamOnPhone Microphone e CamOnPhone Speaker selecionados." width="560"></a>
-  <a href="../assets/android-pt.webp"><img src="../assets/android-pt.webp" alt="Ecrã do CamOnPhone no Android com emparelhamento por QR e controlos de áudio." width="170"></a>
+  <a href="../assets/android-pt.webp"><img src="../assets/android-pt.webp" alt="Ecrã do CamOnPhone no Android com emparelhamento por QR e controlos de áudio." width="230"></a>
 </p>
 
 - **Áudio bidirecional** · Usa o microfone do telemóvel. Podes alternar entre o auscultador e o altifalante durante a ligação.
@@ -71,7 +73,7 @@ CamOnPhone Microphone envia a tua voz para a reunião. CamOnPhone Speaker envia 
 
 ## Conteúdo do instalador do Windows
 
-O instalador x64 da versão 0.0.1 Public Alpha inclui o ambiente de execução do .NET e os componentes de câmara e áudio para instalação offline. A tabela apresenta os tamanhos aproximados no ficheiro descarregado.
+O instalador x64 da versão 0.0.2 Public Alpha inclui o ambiente de execução do .NET e os componentes de câmara e áudio para instalação offline. A tabela apresenta os tamanhos aproximados no ficheiro descarregado.
 
 | Componente | Tamanho da transferência |
 | --- | ---: |

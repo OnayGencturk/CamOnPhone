@@ -6,13 +6,15 @@
 
 <a id="fr"></a>
 
-Transformez votre téléphone Android en webcam sans fil pour Windows 11. Utilisez-le comme caméra et micro dans Microsoft Teams, Jitsi Meet ou Google Meet et écoutez la réunion sur le haut-parleur du téléphone.
+Utilise ton téléphone Android comme webcam, micro ou haut-parleur du PC. Choisis les périphériques CamOnPhone dont tu as besoin dans Windows ou utilise les trois dans Teams, Jitsi Meet et Google Meet.
 
-[**Télécharger pour Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Télécharger l’APK Android**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
+Choisis la caméra avant ou arrière. Mets la vidéo en pause sur le téléphone pour afficher une image fixe pendant la conversation.
+
+[**Télécharger pour Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Windows-0.0.2-alpha-x64.exe) · [**Télécharger l’APK Android**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Android-0.0.2-alpha.apk)
 
 <p>
   <a href="../assets/windows-fr.webp"><img src="../assets/windows-fr.webp" alt="CamOnPhone pour Windows avec CamOnPhone Microphone et CamOnPhone Speaker sélectionnés." width="560"></a>
-  <a href="../assets/android-fr.webp"><img src="../assets/android-fr.webp" alt="L’écran de CamOnPhone sur Android avec l’association QR et les réglages audio." width="170"></a>
+  <a href="../assets/android-fr.webp"><img src="../assets/android-fr.webp" alt="L’écran de CamOnPhone sur Android avec l’association QR et les réglages audio." width="230"></a>
 </p>
 
 - **Audio bidirectionnel** · Parlez avec le micro du téléphone. Vous pouvez choisir l’écouteur ou le haut-parleur pendant la connexion.
@@ -71,7 +73,7 @@ CamOnPhone Microphone transmet votre voix à la réunion. CamOnPhone Speaker env
 
 ## Contenu du programme d’installation Windows
 
-Le programme d’installation x64 de la version 0.0.1 Public Alpha contient l’environnement d’exécution .NET et les composants de caméra et d’audio pour l’installation hors ligne. Le tableau indique leurs tailles approximatives dans le fichier téléchargé.
+Le programme d’installation x64 de la version 0.0.2 Public Alpha contient l’environnement d’exécution .NET et les composants de caméra et d’audio pour l’installation hors ligne. Le tableau indique leurs tailles approximatives dans le fichier téléchargé.
 
 | Composant | Taille au téléchargement |
 | --- | ---: |

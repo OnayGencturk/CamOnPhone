@@ -6,13 +6,15 @@
 
 <a id="tr"></a>
 
-Android telefonunu Windows 11 için kablosuz web kamerasına dönüştür. Microsoft Teams, Jitsi Meet veya Google Meet’te telefonunu kamera ve mikrofon olarak kullan, görüşme sesini telefon hoparlöründen dinle.
+Android telefonunu Windows’ta web kamera, PC mikrofonu veya PC hoparlörü olarak kullan. İhtiyacın olan CamOnPhone aygıtlarını seç veya üçünü Teams, Jitsi Meet ve Google Meet’te birlikte kullan.
 
-[**Windows için indir**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Android APK’yı indir**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
+Ön veya arka kamerayı seç. Görüşme sürerken telefondan görüntüyü durdurup sabit bir görsel gösterebilirsin.
+
+[**Windows için indir**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Windows-0.0.2-alpha-x64.exe) · [**Android APK’yı indir**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Android-0.0.2-alpha.apk)
 
 <p>
   <a href="../assets/windows-tr.webp"><img src="../assets/windows-tr.webp" alt="Windows’ta CamOnPhone Microphone ve CamOnPhone Speaker seçili." width="560"></a>
-  <a href="../assets/android-tr.webp"><img src="../assets/android-tr.webp" alt="CamOnPhone Android ekranında QR eşleştirme ve ses seçenekleri." width="170"></a>
+  <a href="../assets/android-tr.webp"><img src="../assets/android-tr.webp" alt="CamOnPhone Android ekranında QR eşleştirme ve ses seçenekleri." width="230"></a>
 </p>
 
 - **İki yönlü ses** · Sesini telefon mikrofonundan gönder. Gelen ses için bağlantı sırasında ahize veya hoparlörü seç.
@@ -71,7 +73,7 @@ CamOnPhone Microphone sesini görüşmeye gönderir. CamOnPhone Speaker gelen se
 
 ## Windows kurucusunun içeriği
 
-0.0.1 Public Alpha x64 kurucusu, çevrimdışı kurulum için .NET çalışma zamanını ve kamera ile ses bileşenlerini içerir. Aşağıdaki değerler indirilen dosyanın yaklaşık boyutlarıdır.
+0.0.2 Public Alpha x64 kurucusu, çevrimdışı kurulum için .NET çalışma zamanını ve kamera ile ses bileşenlerini içerir. Aşağıdaki değerler indirilen dosyanın yaklaşık boyutlarıdır.
 
 | Bileşen | İndirme boyutu |
 | --- | ---: |

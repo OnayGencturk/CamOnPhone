@@ -6,13 +6,15 @@
 
 <a id="es"></a>
 
-Convierte tu teléfono Android en una webcam inalámbrica para Windows 11. Úsalo como cámara y micrófono en Microsoft Teams, Jitsi Meet o Google Meet y escucha la reunión por el altavoz del teléfono.
+Usa tu móvil Android como webcam, micrófono o altavoz del PC. Elige los dispositivos CamOnPhone que necesites en Windows o usa los tres en Teams, Jitsi Meet y Google Meet.
 
-[**Descargar para Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Descargar el APK de Android**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
+Elige la cámara frontal o trasera. Pausa el vídeo desde el móvil para mostrar una imagen fija mientras sigue la conversación.
+
+[**Descargar para Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Windows-0.0.2-alpha-x64.exe) · [**Descargar el APK de Android**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Android-0.0.2-alpha.apk)
 
 <p>
   <a href="../assets/windows-es.webp"><img src="../assets/windows-es.webp" alt="CamOnPhone para Windows con CamOnPhone Microphone y CamOnPhone Speaker seleccionados." width="560"></a>
-  <a href="../assets/android-es.webp"><img src="../assets/android-es.webp" alt="Pantalla de CamOnPhone en Android con vinculación por QR y controles de audio." width="170"></a>
+  <a href="../assets/android-es.webp"><img src="../assets/android-es.webp" alt="Pantalla de CamOnPhone en Android con vinculación por QR y controles de audio." width="230"></a>
 </p>
 
 - **Audio bidireccional** · Habla por el micrófono del teléfono. Puedes cambiar entre el auricular y el altavoz durante la conexión.
@@ -71,7 +73,7 @@ CamOnPhone Microphone envía tu voz a la reunión. CamOnPhone Speaker envía el 
 
 ## Contenido del instalador de Windows
 
-El instalador x64 de 0.0.1 Public Alpha incluye el entorno de ejecución de .NET y los componentes de cámara y audio para la instalación sin conexión. La tabla indica los tamaños aproximados dentro de la descarga.
+El instalador x64 de 0.0.2 Public Alpha incluye el entorno de ejecución de .NET y los componentes de cámara y audio para la instalación sin conexión. La tabla indica los tamaños aproximados dentro de la descarga.
 
 | Componente | Tamaño de descarga |
 | --- | ---: |

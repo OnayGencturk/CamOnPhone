@@ -6,13 +6,15 @@
 
 <a id="de"></a>
 
-Mach dein Android-Smartphone zur drahtlosen Webcam für Windows 11. Nutze es in Microsoft Teams, Jitsi Meet oder Google Meet als Kamera und Mikrofon und höre den Gesprächston über den Telefonlautsprecher.
+Nutze dein Android-Smartphone als Webcam, PC-Mikrofon oder PC-Lautsprecher. Wähle die CamOnPhone-Geräte, die du in Windows brauchst, oder nutze alle drei in Teams, Jitsi Meet und Google Meet.
 
-[**Für Windows herunterladen**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Android-APK herunterladen**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
+Wähle die Vorder- oder Rückkamera. Pausiere das Video am Smartphone, um während des Gesprächs ein Standbild zu zeigen.
+
+[**Für Windows herunterladen**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Windows-0.0.2-alpha-x64.exe) · [**Android-APK herunterladen**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Android-0.0.2-alpha.apk)
 
 <p>
   <a href="../assets/windows-de.webp"><img src="../assets/windows-de.webp" alt="CamOnPhone für Windows mit ausgewähltem CamOnPhone Microphone und CamOnPhone Speaker." width="560"></a>
-  <a href="../assets/android-de.webp"><img src="../assets/android-de.webp" alt="Die CamOnPhone-Ansicht auf Android mit QR-Kopplung und Audiooptionen." width="170"></a>
+  <a href="../assets/android-de.webp"><img src="../assets/android-de.webp" alt="Die CamOnPhone-Ansicht auf Android mit QR-Kopplung und Audiooptionen." width="230"></a>
 </p>
 
 - **Audio in beide Richtungen** · Sprich über das Telefonmikrofon. Für den eingehenden Ton kannst du während der Verbindung zwischen Hörer und Lautsprecher wechseln.
@@ -71,7 +73,7 @@ CamOnPhone Microphone überträgt deine Stimme ins Meeting. CamOnPhone Speaker l
 
 ## Inhalt des Windows-Installationspakets
 
-Das x64-Installationspaket für 0.0.1 Public Alpha enthält die .NET-Laufzeitumgebung sowie die Kamera- und Audiokomponenten für eine Offlineinstallation. Die Tabelle zeigt die ungefähren Größen im Download.
+Das x64-Installationspaket für 0.0.2 Public Alpha enthält die .NET-Laufzeitumgebung sowie die Kamera- und Audiokomponenten für eine Offlineinstallation. Die Tabelle zeigt die ungefähren Größen im Download.
 
 | Komponente | Downloadgröße |
 | --- | ---: |

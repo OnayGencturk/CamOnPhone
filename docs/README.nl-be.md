@@ -6,13 +6,15 @@
 
 <a id="nl-be"></a>
 
-Maak van je Android-telefoon een draadloze webcam voor Windows 11. Gebruik de telefoon als camera en microfoon in Microsoft Teams, Jitsi Meet of Google Meet en beluister de vergadering via de telefoonluidspreker.
+Gebruik je Android-telefoon als webcam, pc-microfoon of pc-luidspreker. Kies de CamOnPhone-apparaten die je nodig hebt in Windows of gebruik ze alle drie in Teams, Jitsi Meet en Google Meet.
 
-[**Download voor Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Download de Android-APK**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
+Kies de voor- of achtercamera. Pauzeer video op je telefoon en toon een stilstaand beeld terwijl het gesprek doorgaat.
+
+[**Download voor Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Windows-0.0.2-alpha-x64.exe) · [**Download de Android-APK**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Android-0.0.2-alpha.apk)
 
 <p>
   <a href="../assets/windows-nl-be.webp"><img src="../assets/windows-nl-be.webp" alt="CamOnPhone op Windows met CamOnPhone Microphone en CamOnPhone Speaker geselecteerd." width="560"></a>
-  <a href="../assets/android-nl-be.webp"><img src="../assets/android-nl-be.webp" alt="Het CamOnPhone-scherm op Android met QR-koppeling en geluidsinstellingen." width="170"></a>
+  <a href="../assets/android-nl-be.webp"><img src="../assets/android-nl-be.webp" alt="Het CamOnPhone-scherm op Android met QR-koppeling en geluidsinstellingen." width="230"></a>
 </p>
 
 - **Geluid in twee richtingen** · Gebruik de telefoonmicrofoon om te spreken. Kies ook tijdens het gesprek tussen de oorluidspreker en de luidspreker.
@@ -71,7 +73,7 @@ CamOnPhone Microphone verstuurt je stem. CamOnPhone Speaker stuurt het gespreksg
 
 ## Wat zit er in het Windows-installatieprogramma?
 
-Het x64-installatieprogramma voor 0.0.1 Public Alpha bevat de .NET-runtime en de camera- en geluidscomponenten voor offline installatie. De tabel toont de geschatte downloadgrootte per onderdeel.
+Het x64-installatieprogramma voor 0.0.2 Public Alpha bevat de .NET-runtime en de camera- en geluidscomponenten voor offline installatie. De tabel toont de geschatte downloadgrootte per onderdeel.
 
 | Onderdeel | Downloadgrootte |
 | --- | ---: |

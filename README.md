@@ -4,9 +4,11 @@
 
 # CamOnPhone
 
-**Use your phone as a camera for Windows 11.** CamOnPhone pairs your Android phone over Wi-Fi Direct so you can use it as a wireless webcam with two-way audio in Microsoft Teams, Jitsi Meet, and Google Meet. Choose the front or rear camera, speak into the phone microphone, and hear the meeting through the phone speaker.
+**Use your phone as a camera for Windows 11.** Use your Android phone as a webcam, a PC microphone or a PC loudspeaker. Choose the CamOnPhone devices you need in Windows, or use all three together in Teams, Jitsi Meet and Google Meet.
 
-**0.0.1 Public Alpha** · [Windows 11 x64](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [Android 10+](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk) · [Release notes](https://github.com/OnayGencturk/CamOnPhone/releases/tag/v0.0.1-alpha)
+**0.0.2 Public Alpha** · [Windows 11 x64](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Windows-0.0.2-alpha-x64.exe) · [Android 10+](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Android-0.0.2-alpha.apk) · [Release notes](https://github.com/OnayGencturk/CamOnPhone/releases/tag/v0.0.2-alpha)
+
+CamOnPhone connects over Wi-Fi Direct. Use **Pause video** on the phone to show a static image while audio continues.
 
 ## Quick start
 
@@ -20,11 +22,11 @@
 
 Use your smartphone as a camera for video calls. Install CamOnPhone on your Windows PC and Android phone, scan the pairing QR code, then select the CamOnPhone camera, microphone, and speaker in your meeting app.
 
-[**Download for Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Download the Android APK**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
+[**Download for Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Windows-0.0.2-alpha-x64.exe) · [**Download the Android APK**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Android-0.0.2-alpha.apk)
 
 <p>
   <a href="assets/windows-en.webp"><img src="assets/windows-en.webp" alt="CamOnPhone for Windows with CamOnPhone Microphone and CamOnPhone Speaker selected." width="560"></a>
-  <a href="assets/android-en.webp"><img src="assets/android-en.webp" alt="The CamOnPhone Android screen with QR pairing and audio controls." width="170"></a>
+  <a href="assets/android-en.webp"><img src="assets/android-en.webp" alt="The CamOnPhone Android screen with QR pairing and audio controls." width="230"></a>
 </p>
 
 - **Two-way audio** · Send your voice through the phone microphone. Choose the earpiece or loudspeaker for incoming audio, even while connected.
@@ -83,7 +85,7 @@ CamOnPhone Microphone carries your voice to the call. CamOnPhone Speaker sends t
 
 ## What's in the Windows installer
 
-The x64 installer for 0.0.1 Public Alpha includes the .NET runtime and the camera and audio components for offline installation. Sizes below are approximate and refer to the download.
+The x64 installer for 0.0.2 Public Alpha includes the .NET runtime and the camera and audio components for offline installation. Sizes below are approximate and refer to the download.
 
 | Component | Download size |
 | --- | ---: |
@@ -91,7 +93,7 @@ The x64 installer for 0.0.1 Public Alpha includes the .NET runtime and the camer
 | Signed USB/IP installer for two-way audio | 26.08 MB |
 | CamOnPhone audio helper | 0.44 MB |
 | Virtual camera DLL | 0.16 MB |
-| CamOnPhone app, images and other files | 1.58 MB |
-| **Total** | 83.73 MB |
+| CamOnPhone app, images and other files | 1.91 MB |
+| **Total** | 84.06 MB |
 
 [CamOnPhone · Open the set-up guide](https://camonphone.com/#kurulum)
