@@ -14,7 +14,7 @@
 <a id="en"></a>
 ## English
 
-Use your Android phone as a webcam for Windows. Send your voice through the phone microphone and listen to meeting audio on the phone speaker.
+Turn your Android phone into a wireless webcam for Windows 11. Use it as your PC camera and microphone in Microsoft Teams or Jitsi, and listen through the phone speaker.
 
 [**Download for Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Download the Android APK**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
 
@@ -62,7 +62,7 @@ The x64 installer for 0.0.1 Public Alpha includes the .NET runtime and the camer
 <a id="tr"></a>
 ## Türkçe
 
-Android telefonunu Windows kamerası olarak kullan. Sesini telefonun mikrofonuyla görüşmeye gönder, görüşme sesini telefonun hoparlöründen dinle.
+Android telefonunu Windows 11 için kablosuz web kamerasına dönüştür. Microsoft Teams veya Jitsi’de telefonunu kamera ve mikrofon olarak kullan, görüşme sesini telefon hoparlöründen dinle.
 
 [**Windows için indir**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Android APK’yı indir**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
 
@@ -110,7 +110,7 @@ CamOnPhone Microphone sesini görüşmeye gönderir. CamOnPhone Speaker gelen se
 <a id="nl-be"></a>
 ## Nederlands (België)
 
-Gebruik je Android-telefoon als webcam voor Windows. Praat via de microfoon van je telefoon en beluister de vergadering via de telefoonluidspreker.
+Maak van je Android-telefoon een draadloze webcam voor Windows 11. Gebruik de telefoon als camera en microfoon in Microsoft Teams of Jitsi en beluister de vergadering via de telefoonluidspreker.
 
 [**Download voor Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Download de Android-APK**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
 
@@ -158,7 +158,7 @@ Het x64-installatieprogramma voor 0.0.1 Public Alpha bevat de .NET-runtime en de
 <a id="de"></a>
 ## Deutsch
 
-Nutze dein Android-Smartphone als Webcam für Windows. Sprich über das Telefonmikrofon und höre den Besprechungston über den Telefonlautsprecher.
+Mach dein Android-Smartphone zur drahtlosen Webcam für Windows 11. Nutze es in Microsoft Teams oder Jitsi als Kamera und Mikrofon und höre den Gesprächston über den Telefonlautsprecher.
 
 [**Für Windows herunterladen**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Android-APK herunterladen**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
 
@@ -206,7 +206,7 @@ Das x64-Installationspaket für 0.0.1 Public Alpha enthält die .NET-Laufzeitumg
 <a id="es"></a>
 ## Español
 
-Usa tu móvil Android como webcam para Windows. Habla con el micrófono del móvil y escucha la reunión por su altavoz.
+Convierte tu teléfono Android en una webcam inalámbrica para Windows 11. Úsalo como cámara y micrófono en Microsoft Teams o Jitsi y escucha la reunión por el altavoz del teléfono.
 
 [**Descargar para Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Descargar el APK de Android**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
 
@@ -254,7 +254,7 @@ El instalador x64 de 0.0.1 Public Alpha incluye el entorno de ejecución de .NET
 <a id="pt"></a>
 ## Português
 
-Usa o teu telemóvel Android como webcam para Windows. Fala pelo microfone do telemóvel e ouve a reunião pelo altifalante.
+Transforma o teu telemóvel Android numa webcam sem fios para Windows 11. Usa-o como câmara e microfone no Microsoft Teams ou no Jitsi e ouve a reunião pelo altifalante do telemóvel.
 
 [**Descarregar para Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Descarregar o APK para Android**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
 
@@ -302,7 +302,7 @@ O instalador x64 da versão 0.0.1 Public Alpha inclui o ambiente de execução d
 <a id="fr"></a>
 ## Français
 
-Utilise ton téléphone Android comme webcam pour Windows. Parle avec le micro du téléphone et écoute la réunion sur son haut-parleur.
+Transformez votre téléphone Android en webcam sans fil pour Windows 11. Utilisez-le comme caméra et micro dans Microsoft Teams ou Jitsi et écoutez la réunion sur le haut-parleur du téléphone.
 
 [**Télécharger pour Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Télécharger l’APK Android**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
 
