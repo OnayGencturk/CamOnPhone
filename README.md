@@ -2,7 +2,7 @@
 
 # CamOnPhone
 
-**Use your phone as a camera for Windows 11.** CamOnPhone turns your Android smartphone into a wireless webcam with two-way audio for Microsoft Teams, Jitsi Meet, and Google Meet. Choose either phone camera, speak into the phone microphone, and hear the meeting through the phone speaker.
+**Use your phone as a camera for Windows 11.** CamOnPhone pairs your Android phone over Wi-Fi Direct so you can use it as a wireless webcam with two-way audio in Microsoft Teams, Jitsi Meet, and Google Meet. Choose the front or rear camera, speak into the phone microphone, and hear the meeting through the phone speaker.
 
 **0.0.1 Public Alpha** · [Windows 11 x64](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [Android 10+](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk) · [Release notes](https://github.com/OnayGencturk/CamOnPhone/releases/tag/v0.0.1-alpha)
 
@@ -13,7 +13,7 @@
 <a id="en"></a>
 ## English
 
-Turn your Android phone into a wireless webcam for Windows 11. Use it as your PC camera and microphone in Microsoft Teams, Jitsi Meet, or Google Meet, and listen through the phone speaker.
+Use your smartphone as a camera for video calls. Install CamOnPhone on your Windows PC and Android phone, scan the pairing QR code, then select the CamOnPhone camera, microphone, and speaker in your meeting app.
 
 [**Download for Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Download the Android APK**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
 
