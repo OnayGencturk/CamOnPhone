@@ -1,0 +1,2 @@
+3927563e8ef32a885786bed4fbbb7da4bf9952741f159c46a1fa44dd50fac9cb  CamOnPhone-Windows-0.0.2-alpha-x64.exe
+4d10d3743772abee28fd3fb4fc7f08e9db52dc72f4c84c24e4e8e632f1063478  CamOnPhone-Android-0.0.2-alpha.apk
