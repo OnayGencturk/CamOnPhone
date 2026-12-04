@@ -6,9 +6,15 @@
 
 **0.0.1 Public Alpha** · [Windows 11 x64](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [Android 10+](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk) · [Release notes](https://github.com/OnayGencturk/CamOnPhone/releases/tag/v0.0.1-alpha)
 
-[Meeting setup guide and two-way audio demos](Meeting-Setup.md)
-
 [English](#en) · [Türkçe](#tr) · [Nederlands (België)](#nl-be) · [Deutsch](#de) · [Español](#es) · [Português](#pt) · [Français](#fr)
+
+## Quick start
+
+1. Install CamOnPhone on your Windows PC and Android phone using both downloads above.
+2. Select **Connect phone** on the PC. In CamOnPhone on Android, tap **Scan PC QR code** and scan the code on the Windows screen.
+3. When the phone preview appears, select **CamOnPhone** as the camera, **CamOnPhone Microphone** as the microphone, and **CamOnPhone Speaker** as the speaker in your meeting app.
+
+[Setup for Microsoft Teams, Jitsi Meet, and Google Meet](Meeting-Setup.md) · [Watch the two-way audio demo](Meeting-Setup.md#two-way-audio)
 
 <a id="en"></a>
 ## English
