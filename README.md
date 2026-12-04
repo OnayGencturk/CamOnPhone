@@ -6,6 +6,8 @@
 
 **0.0.1 Public Alpha** · [Windows 11 x64](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [Android 10+](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk) · [Release notes](https://github.com/OnayGencturk/CamOnPhone/releases/tag/v0.0.1-alpha)
 
+[Microsoft Teams setup guide and two-way audio demo (English)](Teams-Setup.md)
+
 [English](#en) · [Türkçe](#tr) · [Nederlands (België)](#nl-be) · [Deutsch](#de) · [Español](#es) · [Português](#pt) · [Français](#fr)
 
 <p>
