@@ -2,6 +2,8 @@
 
 # CamOnPhone
 
+**Wireless webcam with two-way audio for online meetings.** Use your Android phone as a webcam for Windows 11, speak through its microphone, and listen to the meeting through its speaker.
+
 **0.0.1 Public Alpha** · [Windows 11 x64](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [Android 10+](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk) · [Release notes](https://github.com/OnayGencturk/CamOnPhone/releases/tag/v0.0.1-alpha)
 
 [English](#en) · [Türkçe](#tr) · [Nederlands (België)](#nl-be) · [Deutsch](#de) · [Español](#es) · [Português](#pt) · [Français](#fr)
@@ -18,8 +20,8 @@ Turn your Android phone into a wireless webcam for Windows 11. Use it as your PC
 
 [**Download for Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Download the Android APK**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
 
-- **Front and rear camera** · Choose the front or rear lens. The webcam starts automatically when the phone picture appears.
 - **Two-way audio** · Send your voice through the phone microphone. Choose the earpiece or loudspeaker for incoming audio, even while connected.
+- **Front and rear camera** · Choose the front or rear lens. The webcam starts automatically when the phone picture appears.
 - **QR pairing** · Scan the Windows code once per session. CamOnPhone connects over Wi-Fi Direct and retries automatically after a brief interruption.
 
 ### Set-up
@@ -66,8 +68,8 @@ Android telefonunu Windows 11 için kablosuz web kamerasına dönüştür. Micro
 
 [**Windows için indir**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Android APK’yı indir**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
 
-- **Ön ve arka kamera** · Ön veya arka kamerayı seç. Telefon görüntüsü geldiğinde web kamera otomatik açılır.
 - **İki yönlü ses** · Sesini telefon mikrofonundan gönder. Gelen ses için bağlantı sırasında ahize veya hoparlörü seç.
+- **Ön ve arka kamera** · Ön veya arka kamerayı seç. Telefon görüntüsü geldiğinde web kamera otomatik açılır.
 - **QR kodla eşleştirme** · Oturum başında Windows kodunu bir kez okut. CamOnPhone Wi-Fi Direct ile bağlanır ve kısa kesintilerden sonra otomatik olarak yeniden bağlanmayı dener.
 
 ### Kurulum
@@ -114,8 +116,8 @@ Maak van je Android-telefoon een draadloze webcam voor Windows 11. Gebruik de te
 
 [**Download voor Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Download de Android-APK**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
 
-- **Camera vooraan en achteraan** · Kies de voor- of achtercamera. Zodra je beeld ziet, start de webcam automatisch.
 - **Geluid in twee richtingen** · Gebruik de telefoonmicrofoon om te spreken. Kies ook tijdens het gesprek tussen de oorluidspreker en de luidspreker.
+- **Camera vooraan en achteraan** · Kies de voor- of achtercamera. Zodra je beeld ziet, start de webcam automatisch.
 - **Koppelen met een QR-code** · Scan de Windows-code één keer per sessie. CamOnPhone gebruikt Wi-Fi Direct en probeert na een korte onderbreking automatisch opnieuw te verbinden.
 
 ### Installatie
@@ -162,8 +164,8 @@ Mach dein Android-Smartphone zur drahtlosen Webcam für Windows 11. Nutze es in 
 
 [**Für Windows herunterladen**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Android-APK herunterladen**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
 
-- **Front- und Rückkamera** · Wähle die Vorder- oder Rückkamera. Sobald das Bild am PC erscheint, startet die Webcam automatisch.
 - **Audio in beide Richtungen** · Sprich über das Telefonmikrofon. Für den eingehenden Ton kannst du während der Verbindung zwischen Hörer und Lautsprecher wechseln.
+- **Front- und Rückkamera** · Wähle die Vorder- oder Rückkamera. Sobald das Bild am PC erscheint, startet die Webcam automatisch.
 - **Kopplung per QR-Code** · Scanne den Windows-Code einmal pro Sitzung. CamOnPhone verbindet sich über Wi-Fi Direct und versucht es nach einer kurzen Unterbrechung automatisch erneut.
 
 ### Einrichtung
@@ -210,8 +212,8 @@ Convierte tu teléfono Android en una webcam inalámbrica para Windows 11. Úsal
 
 [**Descargar para Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Descargar el APK de Android**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
 
-- **Cámara frontal y trasera** · Elige la cámara frontal o trasera. La webcam se activa al aparecer la imagen del teléfono.
 - **Audio bidireccional** · Habla por el micrófono del teléfono. Puedes cambiar entre el auricular y el altavoz durante la conexión.
+- **Cámara frontal y trasera** · Elige la cámara frontal o trasera. La webcam se activa al aparecer la imagen del teléfono.
 - **Vinculación con código QR** · Escanea el código de Windows una vez por sesión. CamOnPhone se conecta por Wi-Fi Direct y vuelve a intentarlo automáticamente tras un corte breve.
 
 ### Configuración
@@ -258,8 +260,8 @@ Transforma o teu telemóvel Android numa webcam sem fios para Windows 11. Usa-o 
 
 [**Descarregar para Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Descarregar o APK para Android**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
 
-- **Câmara frontal e traseira** · Escolhe a câmara frontal ou traseira. A webcam liga-se assim que aparece a imagem do telemóvel.
 - **Áudio bidirecional** · Usa o microfone do telemóvel. Podes alternar entre o auscultador e o altifalante durante a ligação.
+- **Câmara frontal e traseira** · Escolhe a câmara frontal ou traseira. A webcam liga-se assim que aparece a imagem do telemóvel.
 - **Emparelhamento por QR** · Lê o código do Windows uma vez por sessão. O CamOnPhone usa Wi-Fi Direct e tenta restabelecer a ligação após uma interrupção breve.
 
 ### Configuração
@@ -306,8 +308,8 @@ Transformez votre téléphone Android en webcam sans fil pour Windows 11. Utilis
 
 [**Télécharger pour Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Télécharger l’APK Android**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
 
-- **Caméras avant et arrière** · Choisissez la caméra avant ou arrière. La webcam s’active dès que l’image du téléphone s’affiche.
 - **Audio bidirectionnel** · Parlez avec le micro du téléphone. Vous pouvez choisir l’écouteur ou le haut-parleur pendant la connexion.
+- **Caméras avant et arrière** · Choisissez la caméra avant ou arrière. La webcam s’active dès que l’image du téléphone s’affiche.
 - **Association par code QR** · Scannez le code Windows une fois par session. CamOnPhone utilise Wi-Fi Direct et tente de se reconnecter automatiquement après une courte coupure.
 
 ### Installation
