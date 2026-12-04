@@ -2,25 +2,25 @@
 
 # CamOnPhone
 
-**Wireless webcam with two-way audio for online meetings.** Use your Android phone as a webcam for Windows 11, speak through its microphone, and listen to the meeting through its speaker.
+**Use your phone as a camera for Windows 11.** CamOnPhone turns your Android smartphone into a wireless webcam with two-way audio for Microsoft Teams, Jitsi Meet, and Google Meet. Choose either phone camera, speak into the phone microphone, and hear the meeting through the phone speaker.
 
 **0.0.1 Public Alpha** · [Windows 11 x64](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [Android 10+](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk) · [Release notes](https://github.com/OnayGencturk/CamOnPhone/releases/tag/v0.0.1-alpha)
 
-[Microsoft Teams setup guide and two-way audio demo (English)](Teams-Setup.md)
+[Meeting setup guide and two-way audio demos](Meeting-Setup.md)
 
 [English](#en) · [Türkçe](#tr) · [Nederlands (België)](#nl-be) · [Deutsch](#de) · [Español](#es) · [Português](#pt) · [Français](#fr)
-
-<p>
-  <img src="CamOnPhone-Windows-Home.png" alt="CamOnPhone · Windows" width="600">
-  <img src="CamOnPhone-Android-Home.png" alt="CamOnPhone · Android" width="190">
-</p>
 
 <a id="en"></a>
 ## English
 
-Turn your Android phone into a wireless webcam for Windows 11. Use it as your PC camera and microphone in Microsoft Teams or Jitsi, and listen through the phone speaker.
+Turn your Android phone into a wireless webcam for Windows 11. Use it as your PC camera and microphone in Microsoft Teams, Jitsi Meet, or Google Meet, and listen through the phone speaker.
 
 [**Download for Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Download the Android APK**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
+
+<p>
+  <a href="assets/windows-en.webp"><img src="assets/windows-en.webp" alt="CamOnPhone for Windows with CamOnPhone Microphone and CamOnPhone Speaker selected." width="560"></a>
+  <a href="assets/android-en.webp"><img src="assets/android-en.webp" alt="The CamOnPhone Android screen with QR pairing and audio controls." width="170"></a>
+</p>
 
 - **Two-way audio** · Send your voice through the phone microphone. Choose the earpiece or loudspeaker for incoming audio, even while connected.
 - **Front and rear camera** · Choose the front or rear lens. The webcam starts automatically when the phone picture appears.
@@ -32,13 +32,15 @@ Turn your Android phone into a wireless webcam for Windows 11. Use it as your PC
 2. **Set up Android** · Open the Android APK and follow the installation prompts. Allow camera and nearby Wi-Fi access for pairing. Enable microphone access to send your voice.
 3. **QR pairing** · Open the pairing screen on Windows and scan its QR code from CamOnPhone on Android. Confirm the connection on your phone.
 4. **Check the picture on Windows** · Once the picture appears on the PC, the virtual webcam is ready to select in your meeting app.
-5. **Choose devices for your meeting** · Open the device settings in Teams or Jitsi and select these devices.
+5. **Choose devices for your meeting** · Open the audio and video settings in your meeting app and select these devices.
 
 - **Camera** · CamOnPhone
 - **Microphone** · CamOnPhone Microphone
 - **Speaker** · CamOnPhone Speaker
 
-<img src="https://camonphone.com/assets/windows-setup-en.webp" width="346" height="125" alt="The CamOnPhone installer window with the Install CamOnPhone button.">
+[**Find your meeting app · Microsoft Teams, Jitsi Meet, Google Meet**](Meeting-Setup.md#en)
+
+<img src="assets/windows-setup-en.webp" width="346" height="125" alt="The CamOnPhone installer window with the Install CamOnPhone button.">
 
 ### Windows drivers
 
@@ -66,9 +68,14 @@ The x64 installer for 0.0.1 Public Alpha includes the .NET runtime and the camer
 <a id="tr"></a>
 ## Türkçe
 
-Android telefonunu Windows 11 için kablosuz web kamerasına dönüştür. Microsoft Teams veya Jitsi’de telefonunu kamera ve mikrofon olarak kullan, görüşme sesini telefon hoparlöründen dinle.
+Android telefonunu Windows 11 için kablosuz web kamerasına dönüştür. Microsoft Teams, Jitsi Meet veya Google Meet’te telefonunu kamera ve mikrofon olarak kullan, görüşme sesini telefon hoparlöründen dinle.
 
 [**Windows için indir**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Android APK’yı indir**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
+
+<p>
+  <a href="assets/windows-tr.webp"><img src="assets/windows-tr.webp" alt="Windows’ta CamOnPhone Microphone ve CamOnPhone Speaker seçili." width="560"></a>
+  <a href="assets/android-tr.webp"><img src="assets/android-tr.webp" alt="CamOnPhone Android ekranında QR eşleştirme ve ses seçenekleri." width="170"></a>
+</p>
 
 - **İki yönlü ses** · Sesini telefon mikrofonundan gönder. Gelen ses için bağlantı sırasında ahize veya hoparlörü seç.
 - **Ön ve arka kamera** · Ön veya arka kamerayı seç. Telefon görüntüsü geldiğinde web kamera otomatik açılır.
@@ -80,13 +87,15 @@ Android telefonunu Windows 11 için kablosuz web kamerasına dönüştür. Micro
 2. **Android’i hazırla** · Android APK’sını aç ve kurulum adımlarını izle. Eşleştirme için kamera ve yakındaki Wi-Fi erişimine izin ver. Sesini göndermek için mikrofon erişimini aç.
 3. **QR kodla eşleştirme** · Windows’ta eşleştirme ekranını aç ve QR kodunu Android’de CamOnPhone ile okut. Telefonda bağlantıyı onayla.
 4. **Windows’ta görüntüyü kontrol et** · Görüntü PC’de belirdiğinde görüşme uygulamasından CamOnPhone kamerasını seçebilirsin.
-5. **Görüşme aygıtlarını seç** · Teams veya Jitsi’de aygıt ayarlarını aç ve bu aygıtları seç.
+5. **Görüşme aygıtlarını seç** · Görüşme uygulamanda ses ve görüntü ayarlarını aç, ardından bu aygıtları seç.
 
 - **Kamera** · CamOnPhone
 - **Mikrofon** · CamOnPhone Microphone
 - **Hoparlör** · CamOnPhone Speaker
 
-<img src="https://camonphone.com/assets/windows-setup-tr.webp" width="346" height="125" alt="CamOnPhone’u kur düğmesinin yer aldığı Windows kurulum penceresi.">
+[**Görüşme uygulamana göre ayarla · Microsoft Teams, Jitsi Meet, Google Meet**](Meeting-Setup.md#tr)
+
+<img src="assets/windows-setup-tr.webp" width="346" height="125" alt="CamOnPhone’u kur düğmesinin yer aldığı Windows kurulum penceresi.">
 
 ### Windows sürücüleri
 
@@ -114,9 +123,14 @@ CamOnPhone Microphone sesini görüşmeye gönderir. CamOnPhone Speaker gelen se
 <a id="nl-be"></a>
 ## Nederlands (België)
 
-Maak van je Android-telefoon een draadloze webcam voor Windows 11. Gebruik de telefoon als camera en microfoon in Microsoft Teams of Jitsi en beluister de vergadering via de telefoonluidspreker.
+Maak van je Android-telefoon een draadloze webcam voor Windows 11. Gebruik de telefoon als camera en microfoon in Microsoft Teams, Jitsi Meet of Google Meet en beluister de vergadering via de telefoonluidspreker.
 
 [**Download voor Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Download de Android-APK**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
+
+<p>
+  <a href="assets/windows-nl-be.webp"><img src="assets/windows-nl-be.webp" alt="CamOnPhone op Windows met CamOnPhone Microphone en CamOnPhone Speaker geselecteerd." width="560"></a>
+  <a href="assets/android-nl-be.webp"><img src="assets/android-nl-be.webp" alt="Het CamOnPhone-scherm op Android met QR-koppeling en geluidsinstellingen." width="170"></a>
+</p>
 
 - **Geluid in twee richtingen** · Gebruik de telefoonmicrofoon om te spreken. Kies ook tijdens het gesprek tussen de oorluidspreker en de luidspreker.
 - **Camera vooraan en achteraan** · Kies de voor- of achtercamera. Zodra je beeld ziet, start de webcam automatisch.
@@ -128,13 +142,15 @@ Maak van je Android-telefoon een draadloze webcam voor Windows 11. Gebruik de te
 2. **Android instellen** · Open de Android-APK en volg de installatiestappen. Sta de camera en toegang tot nabije wifi-apparaten toe om te koppelen. Geef toegang tot de microfoon om je stem te delen.
 3. **Koppelen met een QR-code** · Open het koppelscherm op Windows en scan de QR-code met CamOnPhone op Android. Bevestig de verbinding op je telefoon.
 4. **Controleer het beeld in Windows** · Zodra het beeld op de pc verschijnt, kun je CamOnPhone als camera kiezen in je vergaderapp.
-5. **Kies de apparaten voor je vergadering** · Open de apparaatinstellingen in Teams of Jitsi en selecteer deze apparaten.
+5. **Kies de apparaten voor je vergadering** · Open de audio- en video-instellingen van je vergaderapp en kies deze apparaten.
 
 - **Camera** · CamOnPhone
 - **Microfoon** · CamOnPhone Microphone
 - **Luidspreker** · CamOnPhone Speaker
 
-<img src="https://camonphone.com/assets/windows-setup-nl-be.webp" width="346" height="125" alt="Het installatievenster met de knop Installeer CamOnPhone.">
+[**Stel je vergaderapp in · Microsoft Teams, Jitsi Meet, Google Meet**](Meeting-Setup.md#nl-be)
+
+<img src="assets/windows-setup-nl-be.webp" width="346" height="125" alt="Het installatievenster met de knop Installeer CamOnPhone.">
 
 ### Windows-stuurprogramma’s
 
@@ -162,9 +178,14 @@ Het x64-installatieprogramma voor 0.0.1 Public Alpha bevat de .NET-runtime en de
 <a id="de"></a>
 ## Deutsch
 
-Mach dein Android-Smartphone zur drahtlosen Webcam für Windows 11. Nutze es in Microsoft Teams oder Jitsi als Kamera und Mikrofon und höre den Gesprächston über den Telefonlautsprecher.
+Mach dein Android-Smartphone zur drahtlosen Webcam für Windows 11. Nutze es in Microsoft Teams, Jitsi Meet oder Google Meet als Kamera und Mikrofon und höre den Gesprächston über den Telefonlautsprecher.
 
 [**Für Windows herunterladen**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Android-APK herunterladen**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
+
+<p>
+  <a href="assets/windows-de.webp"><img src="assets/windows-de.webp" alt="CamOnPhone für Windows mit ausgewähltem CamOnPhone Microphone und CamOnPhone Speaker." width="560"></a>
+  <a href="assets/android-de.webp"><img src="assets/android-de.webp" alt="Die CamOnPhone-Ansicht auf Android mit QR-Kopplung und Audiooptionen." width="170"></a>
+</p>
 
 - **Audio in beide Richtungen** · Sprich über das Telefonmikrofon. Für den eingehenden Ton kannst du während der Verbindung zwischen Hörer und Lautsprecher wechseln.
 - **Front- und Rückkamera** · Wähle die Vorder- oder Rückkamera. Sobald das Bild am PC erscheint, startet die Webcam automatisch.
@@ -176,13 +197,15 @@ Mach dein Android-Smartphone zur drahtlosen Webcam für Windows 11. Nutze es in 
 2. **Android einrichten** · Öffne die Android-APK und folge den Installationshinweisen. Erlaube für die Kopplung Kamera und WLAN-Geräte in der Nähe. Erlaube den Mikrofonzugriff, um deine Stimme zu übertragen.
 3. **Kopplung per QR-Code** · Öffne die Kopplungsansicht in Windows und scanne den QR-Code mit CamOnPhone auf Android. Bestätige die Verbindung auf dem Smartphone.
 4. **Bild unter Windows prüfen** · Sobald das Bild am PC erscheint, kannst du CamOnPhone in deiner Meeting-App als Kamera wählen.
-5. **Geräte für die Besprechung wählen** · Öffne in Teams oder Jitsi die Geräteeinstellungen und wähle diese Geräte aus.
+5. **Geräte für die Besprechung wählen** · Öffne die Audio- und Videoeinstellungen deiner Meeting-App und wähle diese Geräte.
 
 - **Kamera** · CamOnPhone
 - **Mikrofon** · CamOnPhone Microphone
 - **Lautsprecher** · CamOnPhone Speaker
 
-<img src="https://camonphone.com/assets/windows-setup-de.webp" width="346" height="125" alt="Das Installationsfenster mit der Schaltfläche CamOnPhone installieren.">
+[**Meeting-App einrichten · Microsoft Teams, Jitsi Meet, Google Meet**](Meeting-Setup.md#de)
+
+<img src="assets/windows-setup-de.webp" width="346" height="125" alt="Das Installationsfenster mit der Schaltfläche CamOnPhone installieren.">
 
 ### Windows-Treiber
 
@@ -210,9 +233,14 @@ Das x64-Installationspaket für 0.0.1 Public Alpha enthält die .NET-Laufzeitumg
 <a id="es"></a>
 ## Español
 
-Convierte tu teléfono Android en una webcam inalámbrica para Windows 11. Úsalo como cámara y micrófono en Microsoft Teams o Jitsi y escucha la reunión por el altavoz del teléfono.
+Convierte tu teléfono Android en una webcam inalámbrica para Windows 11. Úsalo como cámara y micrófono en Microsoft Teams, Jitsi Meet o Google Meet y escucha la reunión por el altavoz del teléfono.
 
 [**Descargar para Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Descargar el APK de Android**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
+
+<p>
+  <a href="assets/windows-es.webp"><img src="assets/windows-es.webp" alt="CamOnPhone para Windows con CamOnPhone Microphone y CamOnPhone Speaker seleccionados." width="560"></a>
+  <a href="assets/android-es.webp"><img src="assets/android-es.webp" alt="Pantalla de CamOnPhone en Android con vinculación por QR y controles de audio." width="170"></a>
+</p>
 
 - **Audio bidireccional** · Habla por el micrófono del teléfono. Puedes cambiar entre el auricular y el altavoz durante la conexión.
 - **Cámara frontal y trasera** · Elige la cámara frontal o trasera. La webcam se activa al aparecer la imagen del teléfono.
@@ -224,13 +252,15 @@ Convierte tu teléfono Android en una webcam inalámbrica para Windows 11. Úsal
 2. **Configurar Android** · Abre el APK de Android y sigue los pasos. Permite el acceso a la cámara y a dispositivos Wi-Fi cercanos para vincular. Concede acceso al micrófono para enviar tu voz.
 3. **Vinculación con código QR** · Abre la pantalla de vinculación en Windows y escanea el código QR desde CamOnPhone en Android. Confirma la conexión en el móvil.
 4. **Comprueba la imagen en Windows** · Cuando aparezca la imagen en el PC, elige CamOnPhone como cámara en tu aplicación de reuniones.
-5. **Elegir los dispositivos de la reunión** · Abre la configuración de dispositivos de Teams o Jitsi y selecciona estos dispositivos.
+5. **Elegir los dispositivos de la reunión** · Abre los ajustes de audio y vídeo de tu aplicación de reuniones y elige estos dispositivos.
 
 - **Cámara** · CamOnPhone
 - **Micrófono** · CamOnPhone Microphone
 - **Altavoz** · CamOnPhone Speaker
 
-<img src="https://camonphone.com/assets/windows-setup-es.webp" width="346" height="125" alt="Ventana del instalador con el botón Instalar CamOnPhone.">
+[**Configura tu aplicación de reuniones · Microsoft Teams, Jitsi Meet, Google Meet**](Meeting-Setup.md#es)
+
+<img src="assets/windows-setup-es.webp" width="346" height="125" alt="Ventana del instalador con el botón Instalar CamOnPhone.">
 
 ### Controladores de Windows
 
@@ -258,9 +288,14 @@ El instalador x64 de 0.0.1 Public Alpha incluye el entorno de ejecución de .NET
 <a id="pt"></a>
 ## Português
 
-Transforma o teu telemóvel Android numa webcam sem fios para Windows 11. Usa-o como câmara e microfone no Microsoft Teams ou no Jitsi e ouve a reunião pelo altifalante do telemóvel.
+Transforma o teu telemóvel Android numa webcam sem fios para Windows 11. Usa-o como câmara e microfone no Microsoft Teams, no Jitsi Meet ou no Google Meet e ouve a reunião pelo altifalante do telemóvel.
 
 [**Descarregar para Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Descarregar o APK para Android**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
+
+<p>
+  <a href="assets/windows-pt.webp"><img src="assets/windows-pt.webp" alt="CamOnPhone para Windows com CamOnPhone Microphone e CamOnPhone Speaker selecionados." width="560"></a>
+  <a href="assets/android-pt.webp"><img src="assets/android-pt.webp" alt="Ecrã do CamOnPhone no Android com emparelhamento por QR e controlos de áudio." width="170"></a>
+</p>
 
 - **Áudio bidirecional** · Usa o microfone do telemóvel. Podes alternar entre o auscultador e o altifalante durante a ligação.
 - **Câmara frontal e traseira** · Escolhe a câmara frontal ou traseira. A webcam liga-se assim que aparece a imagem do telemóvel.
@@ -272,13 +307,15 @@ Transforma o teu telemóvel Android numa webcam sem fios para Windows 11. Usa-o 
 2. **Configurar o Android** · Abre o APK para Android e segue os passos. Permite o acesso à câmara e a dispositivos Wi-Fi próximos para emparelhar. Dá acesso ao microfone para enviares a tua voz.
 3. **Emparelhamento por QR** · Abre o ecrã de emparelhamento no Windows e lê o código QR com o CamOnPhone no Android. Confirma a ligação no telemóvel.
 4. **Confirma a imagem no Windows** · Quando aparecer a imagem no PC, escolhe CamOnPhone como câmara na aplicação de reuniões.
-5. **Escolher os dispositivos da reunião** · Abre as definições de dispositivos no Teams ou no Jitsi e seleciona estes dispositivos.
+5. **Escolher os dispositivos da reunião** · Abre as definições de áudio e vídeo da tua aplicação de reuniões e escolhe estes dispositivos.
 
 - **Câmara** · CamOnPhone
 - **Microfone** · CamOnPhone Microphone
 - **Altifalante** · CamOnPhone Speaker
 
-<img src="https://camonphone.com/assets/windows-setup-pt.webp" width="346" height="125" alt="Janela de instalação com o botão Instalar CamOnPhone.">
+[**Configura a tua aplicação de reuniões · Microsoft Teams, Jitsi Meet, Google Meet**](Meeting-Setup.md#pt)
+
+<img src="assets/windows-setup-pt.webp" width="346" height="125" alt="Janela de instalação com o botão Instalar CamOnPhone.">
 
 ### Controladores do Windows
 
@@ -306,9 +343,14 @@ O instalador x64 da versão 0.0.1 Public Alpha inclui o ambiente de execução d
 <a id="fr"></a>
 ## Français
 
-Transformez votre téléphone Android en webcam sans fil pour Windows 11. Utilisez-le comme caméra et micro dans Microsoft Teams ou Jitsi et écoutez la réunion sur le haut-parleur du téléphone.
+Transformez votre téléphone Android en webcam sans fil pour Windows 11. Utilisez-le comme caméra et micro dans Microsoft Teams, Jitsi Meet ou Google Meet et écoutez la réunion sur le haut-parleur du téléphone.
 
 [**Télécharger pour Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Windows-0.0.1-alpha-x64.exe) · [**Télécharger l’APK Android**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.1-alpha/CamOnPhone-Android-0.0.1-alpha.apk)
+
+<p>
+  <a href="assets/windows-fr.webp"><img src="assets/windows-fr.webp" alt="CamOnPhone pour Windows avec CamOnPhone Microphone et CamOnPhone Speaker sélectionnés." width="560"></a>
+  <a href="assets/android-fr.webp"><img src="assets/android-fr.webp" alt="L’écran de CamOnPhone sur Android avec l’association QR et les réglages audio." width="170"></a>
+</p>
 
 - **Audio bidirectionnel** · Parlez avec le micro du téléphone. Vous pouvez choisir l’écouteur ou le haut-parleur pendant la connexion.
 - **Caméras avant et arrière** · Choisissez la caméra avant ou arrière. La webcam s’active dès que l’image du téléphone s’affiche.
@@ -320,13 +362,15 @@ Transformez votre téléphone Android en webcam sans fil pour Windows 11. Utilis
 2. **Configurer Android** · Ouvre l’APK Android et suis les étapes. Autorise l’accès à la caméra et aux appareils Wi-Fi à proximité pour l’association. Autorise le micro pour transmettre ta voix.
 3. **Association par code QR** · Ouvre l’écran d’association sur Windows et scanne son code QR avec CamOnPhone sur Android. Confirme la connexion sur le téléphone.
 4. **Vérifier l’image sous Windows** · Dès que l’image apparaît sur le PC, choisissez CamOnPhone comme caméra dans votre application de réunion.
-5. **Choisir les périphériques de réunion** · Ouvrez les paramètres des périphériques dans Teams ou Jitsi et sélectionnez ces périphériques.
+5. **Choisir les périphériques de réunion** · Ouvre les paramètres audio et vidéo de ton application de réunion et choisis ces périphériques.
 
 - **Caméra** · CamOnPhone
 - **Microphone** · CamOnPhone Microphone
 - **Haut-parleur** · CamOnPhone Speaker
 
-<img src="https://camonphone.com/assets/windows-setup-fr.webp" width="346" height="125" alt="Fenêtre d’installation avec le bouton Installer CamOnPhone.">
+[**Configurer ton application de réunion · Microsoft Teams, Jitsi Meet, Google Meet**](Meeting-Setup.md#fr)
+
+<img src="assets/windows-setup-fr.webp" width="346" height="125" alt="Fenêtre d’installation avec le bouton Installer CamOnPhone.">
 
 ### Pilotes Windows
 

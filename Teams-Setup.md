@@ -1,5 +1,7 @@
 # How to use your Android phone as a camera and microphone in Microsoft Teams
 
+[Meeting setup in seven languages, including Jitsi Meet and Google Meet](Meeting-Setup.md)
+
 CamOnPhone turns an Android phone into a wireless webcam with two-way audio for Teams on Windows. Speak into the phone microphone and hear the other participants through the phone speaker.
 
 ![Animated audio routing diagram. Your voice travels from the phone microphone to the Teams meeting. The other participants’ voices travel from Teams to your phone speaker.](CamOnPhone-Two-Way-Audio.gif)
