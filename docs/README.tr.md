@@ -65,6 +65,14 @@ Android’de CamOnPhone’un telefon mikrofonunu gönderme ve PC sesini oynatma 
 
 Görüşmedeki birinden seni duyduğunu doğrulamasını iste. Sonra o konuşurken sesinin telefondan geldiğini kontrol et.
 
+### Telefonunu Windows için mikrofon olarak kullan
+
+Android telefonunu görüşme veya ses kaydı için mikrofon olarak kullan. Telefonu PC ile eşleştir, mikrofon paylaşımını aç ve Windows uygulamasında giriş olarak CamOnPhone Microphone’u seç.
+
+### Telefonunu PC hoparlörü olarak kullan
+
+Windows sesini Android telefonunun hoparlöründen dinle. Android’de CamOnPhone’da PC sesini oynatmayı aç ve Hoparlör’ü seç. Ardından Windows’ta veya sesi çalan uygulamada çıkış aygıtı olarak CamOnPhone Speaker’ı seç.
+
 ## Windows sürücüleri
 
 Kurucu sanal kamerayı Windows’a kaydeder. Telefondan ilk görüntü gelince CamOnPhone kamerayı otomatik açar.

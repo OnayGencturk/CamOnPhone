@@ -65,6 +65,14 @@ Schakel in CamOnPhone op Android het delen van de telefoonmicrofoon en het afspe
 
 Vraag iemand in de vergadering of die je hoort. Laat die persoon daarna spreken en controleer of je de reactie via je telefoon hoort.
 
+### Gebruik je telefoon als microfoon voor Windows
+
+Gebruik je Android-telefoon als microfoon voor gesprekken of opnames. Koppel hem aan je pc, zet het delen van de telefoonmicrofoon aan en kies CamOnPhone Microphone als invoer in je Windows-app.
+
+### Gebruik je telefoon als luidspreker voor je pc
+
+Speel Windows-geluid af via de luidspreker van je Android-telefoon. Schakel pc-audio in CamOnPhone op Android in en kies Luidspreker. Kies daarna CamOnPhone Speaker als uitvoer in Windows of in de app die het geluid afspeelt.
+
 ## Windows-stuurprogramma’s
 
 De installer registreert de virtuele camera. CamOnPhone schakelt die in zodra het eerste beeld van je telefoon binnenkomt.

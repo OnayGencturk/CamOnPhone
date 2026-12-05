@@ -65,6 +65,14 @@ Dans CamOnPhone sur Android, active le partage du micro du téléphone et la lec
 
 Demande à quelqu’un dans la réunion de confirmer qu’il t’entend. Demande-lui ensuite de parler et vérifie que sa voix sort de ton téléphone.
 
+### Utilisez votre téléphone comme micro pour Windows
+
+Utilisez le micro de votre téléphone Android pour les appels ou les enregistrements vocaux. Associez-le au PC, activez le partage du micro et choisissez CamOnPhone Microphone comme entrée dans votre application Windows.
+
+### Utilisez votre téléphone comme haut-parleur du PC
+
+Écoutez le son de Windows sur le haut-parleur de votre téléphone Android. Activez la lecture du son du PC dans CamOnPhone sur Android et sélectionnez Haut-parleur. Choisissez ensuite CamOnPhone Speaker comme sortie dans Windows ou dans l’application audio.
+
 ## Pilotes Windows
 
 Le programme d’installation enregistre la caméra virtuelle. CamOnPhone l’active dès réception de la première image du téléphone.

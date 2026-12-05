@@ -65,6 +65,14 @@ Aktiviere in CamOnPhone auf Android die Übertragung des Telefonmikrofons und di
 
 Bitte jemanden im Meeting zu bestätigen, dass deine Stimme ankommt. Lass die Person dann sprechen und prüfe, ob du sie über dein Smartphone hörst.
 
+### Das Smartphone als Mikrofon für Windows nutzen
+
+Nutze dein Android-Smartphone als Mikrofon für Anrufe oder Sprachaufnahmen. Kopple es mit dem PC, aktiviere die Mikrofonfreigabe und wähle CamOnPhone Microphone als Eingang in deiner Windows-App.
+
+### Das Smartphone als PC-Lautsprecher nutzen
+
+Spiele Windows-Ton über den Lautsprecher deines Android-Smartphones ab. Aktiviere in CamOnPhone unter Android die PC-Tonwiedergabe und wähle den Lautsprecher. Wähle anschließend CamOnPhone Speaker als Ausgabe in Windows oder in der jeweiligen App.
+
 ## Windows-Treiber
 
 Das Installationsprogramm registriert die virtuelle Kamera. CamOnPhone aktiviert sie, sobald das erste Bild vom Telefon eintrifft.

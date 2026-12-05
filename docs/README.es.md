@@ -65,6 +65,14 @@ En CamOnPhone para Android, activa el envío del micrófono del móvil y la repr
 
 Pide a alguien en la reunión que confirme que te oye. Luego pídele que hable y comprueba que su voz sale por el móvil.
 
+### Usa tu móvil como micrófono para Windows
+
+Usa tu móvil Android como micro para llamadas o grabaciones de voz. Vincúlalo con tu PC, activa el micrófono del móvil y elige CamOnPhone Microphone como entrada en tu aplicación de Windows.
+
+### Usa tu móvil como altavoz del PC
+
+Reproduce el audio de Windows en el altavoz de tu móvil Android. Activa la reproducción de audio del PC en CamOnPhone para Android y elige Altavoz. Después selecciona CamOnPhone Speaker como salida en Windows o en la aplicación que reproduce el sonido.
+
 ## Controladores de Windows
 
 El instalador registra la cámara virtual. CamOnPhone la activa al recibir la primera imagen del teléfono.

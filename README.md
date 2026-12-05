@@ -77,6 +77,14 @@ In CamOnPhone on Android, turn on phone microphone sharing and playback of PC au
 
 Ask someone in the call to confirm they hear you, then have them speak so you can check that their voice comes through your phone.
 
+### Use your phone as a microphone for Windows
+
+Use your Android phone as a mic for calls or voice recording. Pair it with your PC, enable phone microphone sharing and select CamOnPhone Microphone as the input in your Windows app.
+
+### Use your phone as a speaker for your PC
+
+Play Windows audio through your Android phone’s loudspeaker. Enable PC audio playback in CamOnPhone on Android, select Speaker, then choose CamOnPhone Speaker as the output in Windows or in the app playing the sound.
+
 ## Windows drivers
 
 The installer registers the virtual camera. CamOnPhone enables it after the first image arrives from your phone.

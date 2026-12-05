@@ -65,6 +65,14 @@ No CamOnPhone para Android, ativa a partilha do microfone do telemóvel e a repr
 
 Pede a alguém na reunião que confirme que te ouve. Depois pede-lhe que fale e confirma que a voz sai pelo telemóvel.
 
+### Usa o telemóvel como microfone para Windows
+
+Usa o teu telemóvel Android como microfone para chamadas ou gravações de voz. Emparelha-o com o PC, ativa a partilha do microfone e escolhe CamOnPhone Microphone como entrada na aplicação Windows.
+
+### Usa o telemóvel como altifalante do PC
+
+Ouve o áudio do Windows pelo altifalante do teu telemóvel Android. Ativa a reprodução de áudio do PC no CamOnPhone para Android e escolhe Altifalante. Depois seleciona CamOnPhone Speaker como saída no Windows ou na aplicação que reproduz o som.
+
 ## Controladores do Windows
 
 O instalador regista a câmara virtual. O CamOnPhone ativa-a assim que recebe a primeira imagem do telemóvel.
