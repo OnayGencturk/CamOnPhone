@@ -6,7 +6,7 @@
 
 **Use your phone as a camera for Windows 11.** Use your Android phone as a webcam, a PC microphone or a PC loudspeaker. Choose the CamOnPhone devices you need in Windows, or use all three together in Teams, Jitsi Meet and Google Meet.
 
-**0.0.2 Public Alpha** · [Windows 11 x64](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Windows-0.0.2-alpha-x64.exe) · [Android 10+](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Android-0.0.2-alpha.apk) · [Release notes](https://github.com/OnayGencturk/CamOnPhone/releases/tag/v0.0.2-alpha)
+**0.0.2 Public Alpha** · [Windows 11 x64](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Windows-0.0.2-alpha-x64.exe) · [Android 10+](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Android-0.0.2-alpha.apk) · [Release notes](https://github.com/OnayGencturk/CamOnPhone/releases/tag/v0.0.2-alpha) · [Updates](https://camonphone.com/updates/)
 
 CamOnPhone connects over Wi-Fi Direct. Use **Pause video** on the phone to show a static image while audio continues.
 

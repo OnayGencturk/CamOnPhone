@@ -10,7 +10,7 @@ Usa o teu telemóvel Android como webcam, microfone ou altifalante do PC. Escolh
 
 Escolhe a câmara frontal ou traseira. Pausa o vídeo no telemóvel para mostrar uma imagem fixa enquanto a conversa continua.
 
-[**Descarregar para Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Windows-0.0.2-alpha-x64.exe) · [**Descarregar o APK para Android**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Android-0.0.2-alpha.apk)
+[**Descarregar para Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Windows-0.0.2-alpha-x64.exe) · [**Descarregar o APK para Android**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Android-0.0.2-alpha.apk) · [Novidades](https://camonphone.com/pt/updates/)
 
 <p>
   <a href="../assets/windows-pt.webp"><img src="../assets/windows-pt.webp" alt="CamOnPhone para Windows com CamOnPhone Microphone e CamOnPhone Speaker selecionados." width="560"></a>

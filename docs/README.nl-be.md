@@ -10,7 +10,7 @@ Gebruik je Android-telefoon als webcam, pc-microfoon of pc-luidspreker. Kies de 
 
 Kies de voor- of achtercamera. Pauzeer video op je telefoon en toon een stilstaand beeld terwijl het gesprek doorgaat.
 
-[**Download voor Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Windows-0.0.2-alpha-x64.exe) · [**Download de Android-APK**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Android-0.0.2-alpha.apk)
+[**Download voor Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Windows-0.0.2-alpha-x64.exe) · [**Download de Android-APK**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Android-0.0.2-alpha.apk) · [Updates](https://camonphone.com/nl-be/updates/)
 
 <p>
   <a href="../assets/windows-nl-be.webp"><img src="../assets/windows-nl-be.webp" alt="CamOnPhone op Windows met CamOnPhone Microphone en CamOnPhone Speaker geselecteerd." width="560"></a>

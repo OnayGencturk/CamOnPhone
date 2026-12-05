@@ -10,7 +10,7 @@ Android telefonunu Windows’ta web kamera, PC mikrofonu veya PC hoparlörü ola
 
 Ön veya arka kamerayı seç. Görüşme sürerken telefondan görüntüyü durdurup sabit bir görsel gösterebilirsin.
 
-[**Windows için indir**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Windows-0.0.2-alpha-x64.exe) · [**Android APK’yı indir**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Android-0.0.2-alpha.apk)
+[**Windows için indir**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Windows-0.0.2-alpha-x64.exe) · [**Android APK’yı indir**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Android-0.0.2-alpha.apk) · [Güncellemeler](https://camonphone.com/tr/updates/)
 
 <p>
   <a href="../assets/windows-tr.webp"><img src="../assets/windows-tr.webp" alt="Windows’ta CamOnPhone Microphone ve CamOnPhone Speaker seçili." width="560"></a>

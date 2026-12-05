@@ -10,7 +10,7 @@ Utilise ton téléphone Android comme webcam, micro ou haut-parleur du PC. Chois
 
 Choisis la caméra avant ou arrière. Mets la vidéo en pause sur le téléphone pour afficher une image fixe pendant la conversation.
 
-[**Télécharger pour Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Windows-0.0.2-alpha-x64.exe) · [**Télécharger l’APK Android**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Android-0.0.2-alpha.apk)
+[**Télécharger pour Windows**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Windows-0.0.2-alpha-x64.exe) · [**Télécharger l’APK Android**](https://github.com/OnayGencturk/CamOnPhone/releases/download/v0.0.2-alpha/CamOnPhone-Android-0.0.2-alpha.apk) · [Nouveautés](https://camonphone.com/fr/updates/)
 
 <p>
   <a href="../assets/windows-fr.webp"><img src="../assets/windows-fr.webp" alt="CamOnPhone pour Windows avec CamOnPhone Microphone et CamOnPhone Speaker sélectionnés." width="560"></a>
